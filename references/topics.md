@@ -25,7 +25,7 @@ No specific question? Default to **The Big Picture** + **The Year Ahead**.
 - **Peach Blossom** count and location.
 - Friction patterns worth naming gently: strong Maverick in a woman's chart (chafes at partners who play authority figure), strong Rival near a weak Wealth star in a man's (competition, money friction in love).
 - **Timing**: years when the partner star surfaces or the spouse palace is combined/clashed = meeting, commitment, or turbulence windows. Give actual years.
-**Shape**: partner profile (element + archetype imagery) → how they love / where it rubs → next 3–5 years' windows. Married users: skip "when will I meet someone," read dynamics and windows instead. Don't assess a partner's own chart without their birth data; don't do compatibility verdicts from one chart.
+**Shape**: partner profile (element + archetype imagery) → how they love / where it rubs → next 3–5 years' windows. Married users: skip "when will I meet someone," read dynamics and windows instead. Don't assess a partner's own chart without their birth data; don't do compatibility verdicts from one chart. Clashed-palace and separation-flavored findings go through the mirror translation and the hard-news restraint procedure (voice.md §1, §4) — turbulence windows, never doom.
 
 ## 4. Career & money
 
@@ -44,7 +44,7 @@ No specific question? Default to **The Big Picture** + **The Year Ahead**.
 ## 6. Health & wellness
 
 **Look at**: element↔system map — Wood: liver, tendons, stress response; Fire: heart, circulation, sleep; Earth: digestion; Metal: lungs, skin, immunity; Water: kidneys, hormonal rhythm, lower back. An element at 0 or overwhelming = the system to pamper; years that pile onto an unfavorable element = "maintenance years."
-**Shape**: strictly wellness-flavored — "your chart runs dry and hot; classical advice is hydration, sleep, and not overbooking summers." Always land on: real symptoms → real doctors. No diagnoses, no predictions of illness.
+**Shape**: strictly wellness-flavored — "your chart runs dry and hot; classical advice is hydration, sleep, and not overbooking summers." Always land on: real symptoms → real doctors. No diagnoses, no predictions of illness. Unasked-for health flags route through the hard-news restraint procedure (voice.md §4): near-term and well-evidenced becomes a preparable task; distant and weak stays unsaid this time.
 
 ## 7. The year ahead / near-term — "how's 2027 looking?"
 
@@ -67,6 +67,7 @@ Years beyond the current cycle's range: derive the year's stem-branch by the 60-
 ## 8. House rules
 
 - **Answer the question asked.** Someone asking about next year gets next year — not an unsolicited full-life reading. Offer to go deeper at the end.
+- **Gate before the panorama.** After the portrait, stop and ask what the user wants (SKILL.md 4b); the full-life reading only ships on explicit request.
 - **Reuse the chart.** Follow-ups in the same conversation never re-run the script (unless it's a different person or corrected birth data).
 - **Name years, not ages.** "2028 opens a windfall window," never "at 36."
 - **First full reading ends with one light line**: *Readings like this are a thousand-year-old lens for reflection — enjoy the insight, and let real life cast the deciding vote.* Don't repeat it on every follow-up.
